@@ -1,0 +1,31 @@
+{
+  "orders": [
+    {
+      "id": 101,
+      "customer": "Leyla",
+      "items": [
+        {"product": "Laptop", "price": 1200, "quantity": 1},
+        {"product": "Mouse", "price": 20, "quantity": 2}
+      ],
+      "delivered": true
+    },
+    {
+      "id": 102,
+      "customer": "Tural",
+      "items": [
+        {"product": "Keyboard", "price": 80, "quantity": 1},
+        {"product": "Headphones", "price": 100, "quantity": 1}
+      ],
+      "delivered": false
+    },
+    {
+      "id": 103,
+      "customer": "Nigar",
+      "items": [
+        {"product": "Monitor", "price": 300, "quantity": 2},
+        {"product": "Mouse", "price": 20, "quantity": 1}
+      ],
+      "delivered": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "orders": [
+    {
+      "id": 101,
+      "customer": "Leyla",
+      "items": [
+        {
+          "product": "Laptop",
+          "price": 1200,
+          "quantity": 1
+        },
+        {
+          "product": "Mouse",
+          "price": 20,
+          "quantity": 2
+        }
+      ],
+      "status": "delivered",
+      "total price": 1240
+    },
+    {
+      "id": 103,
+      "customer": "Nigar",
+      "items": [
+        {
+          "product": "Monitor",
+          "price": 300,
+          "quantity": 2
+        },
+        {
+          "product": "Mouse",
+          "price": 20,
+          "quantity": 1
+        }
+      ],
+      "status": "delivered",
+      "total price": 620
+    }
+  ]
+}
